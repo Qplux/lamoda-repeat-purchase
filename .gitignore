@@ -1,0 +1,9 @@
+data/
+outputs/
+*.csv
+*.parquet
+catboost_info/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
